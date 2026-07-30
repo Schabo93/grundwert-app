@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GRUNDWERT Gutachten anfordern</title>
+    <meta
+      name="description"
+      content="Verkehrswertgutachten, Kurzgutachten und Restnutzungsdauergutachten transparent anfragen."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="GRUNDWERT Start">
+        <img src="assets/grundwert-logo.png" alt="GRUNDWERT">
+      </a>
+      <nav class="top-nav" aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#honorar">Honorar</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/header-image.png" alt="">
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Immobiliengutachten in Freiburg und Region Baden</p>
+          <h1 id="hero-title">Verkehrswertgutachten mit klarer Honorarorientierung.</h1>
+          <p>
+            Informieren Sie sich über Vollgutachten, Kurzgutachten und
+            Restnutzungsdauergutachten.
+          </p>
+        </div>
+        <aside class="hero-contact" aria-label="Kontakt">
+          <img src="assets/wolfgang-grothusmann.jpg" alt="Wolfgang Grothusmann">
+          <div>
+            <strong>Wolfgang Grothusmann</strong>
+            <span>Dipl.-Volkswirt / Dipl.-Wirtschaftsingenieur (FH)</span>
+            <a href="tel:+497615899815">0761 - 58 99 815</a>
+          </div>
+        </aside>
+      </section>
+
+      <section class="trust-band" aria-label="Vorteile">
+        <div>
+          <strong>Seit über 25 Jahren</strong>
+          <span>unabhängige Immobilienbewertung</span>
+        </div>
+        <div>
+          <strong>Transparenter Richtwert</strong>
+          <span>Netto, MwSt. und Brutto sofort sichtbar</span>
+        </div>
+        <div>
+          <strong>Fachliche Erstberatung</strong>
+          <span>kostenfrei per Telefon oder Anfrage</span>
+        </div>
+      </section>
+
+      <section class="section" id="leistungen" aria-labelledby="services-title">
+        <div class="section-heading">
+          <p class="eyebrow">Gutachtenarten</p>
+          <h2 id="services-title">Wählen Sie den passenden Umfang.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card is-active" data-service-card="vollgutachten">
+            <div class="service-icon" aria-hidden="true">§</div>
+            <h3>Vollgutachten</h3>
+            <p>
+              Verkehrswertgutachten nach § 194 BauGB, geeignet für Erbe, Scheidung,
+              Verkauf, Betriebsentnahme oder steuerliche Anlässe.
+            </p>
+            <button type="button" data-pick-service="vollgutachten">Auswählen</button>
+          </article>
+          <article class="service-card" data-service-card="kurzgutachten">
+            <div class="service-icon" aria-hidden="true">%</div>
+            <h3>Kurzgutachten</h3>
+            <p>
+              Kompakte Marktwerteinschätzung für schnelle Entscheidungen, Kaufpreisprüfung
+              oder interne Vermögensübersicht.
+            </p>
+            <button type="button" data-pick-service="kurzgutachten">Auswählen</button>
+          </article>
+          <article class="service-card" data-service-card="restnutzungsdauer">
+            <div class="service-icon" aria-hidden="true">Afa</div>
+            <h3>Restnutzungsdauergutachten</h3>
+            <p>
+              Nachvollziehbarer Nachweis der wirtschaftlichen Restnutzungsdauer für
+              vermietete Gebäude und Abschreibungsthemen.
+            </p>
+            <button type="button" data-pick-service="restnutzungsdauer">Auswählen</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section honorar-section" id="honorar" aria-labelledby="fee-title">
+        <div class="section-heading">
+          <p class="eyebrow">Honorar</p>
+          <h2 id="fee-title">Kosten transparent kalkulieren.</h2>
+          <p>
+            Grundlage für Vollgutachten: feste Marktwert-Stufen der Honorartafel ab
+            01.05.2026, netto zzgl. gesetzlicher MwSt. Kurzgutachten werden pauschal
+            mit 998 EUR netto kalkuliert. Restnutzungsdauergutachten starten bei
+            1.290 EUR netto zzgl. Auslagenersatz pro Einheit.
+          </p>
+        </div>
+
+        <div class="fee-layout">
+          <form class="calculator" aria-label="Honorarrechner">
+            <label for="service">Gutachtenart</label>
+            <select id="service" name="service">
+              <option value="vollgutachten">Vollgutachten / Verkehrswertgutachten</option>
+              <option value="kurzgutachten">Kurzgutachten</option>
+              <option value="restnutzungsdauer">Restnutzungsdauergutachten</option>
+            </select>
+
+            <label for="market-value">Geschätzter Verkehrswert (nur Vollgutachten)</label>
+            <div class="value-row">
+              <input id="market-value" name="market-value" type="number" min="0" step="10000" value="750000" aria-label="Verkehrswert in Euro">
+            </div>
+
+            <label for="complexity">Besonderheiten (nur Vollgutachten)</label>
+            <select id="complexity" name="complexity">
+              <option value="standard">Keine bekannten Besonderheiten</option>
+              <option value="medium">Einzelne Besonderheit, z. B. Wohnrecht oder Stichtag (+35 %)</option>
+              <option value="high">Mehrere Besonderheiten oder mehrere bauliche Anlagen (+50 %)</option>
+            </select>
+          </form>
+
+          <aside class="fee-result" aria-live="polite">
+            <p class="result-label">Richtwert</p>
+            <strong id="fee-net">4.600,00 EUR netto</strong>
+            <dl>
+              <div>
+                <dt>MwSt. 19 %</dt>
+                <dd id="fee-tax">874,00 EUR</dd>
+              </div>
+              <div>
+                <dt>Brutto</dt>
+                <dd id="fee-gross">5.474,00 EUR</dd>
+              </div>
+              <div>
+                <dt>Hinweis</dt>
+                <dd id="fee-note">Nettohonorar als Orientierung.</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="fee-examples" aria-label="Preisbeispiele">
+          <article>
+            <span>bis 200.000 EUR</span>
+            <strong>1.750 EUR</strong>
+            <p>Grundhonorar Vollgutachten netto</p>
+          </article>
+          <article>
+            <span>über 200.000 bis 600.000 EUR</span>
+            <strong>3.400 EUR</strong>
+            <p>Grundhonorar Vollgutachten netto</p>
+          </article>
+          <article>
+            <span>über 600.000 bis 1.000.000 EUR</span>
+            <strong>4.600 EUR</strong>
+            <p>Grundhonorar Vollgutachten netto</p>
+          </article>
+          <article>
+            <span>über 1.000.000 bis 2.000.000 EUR</span>
+            <strong>5.400 EUR</strong>
+            <p>Grundhonorar Vollgutachten netto; darüber Pauschalangebot</p>
+          </article>
+          <article>
+            <span>Kurzgutachten</span>
+            <strong>998 EUR</strong>
+            <p>Pauschale netto zzgl. gesetzlicher MwSt.</p>
+          </article>
+          <article>
+            <span>Restnutzungsdauer</span>
+            <strong>ab 1.290 EUR</strong>
+            <p>Pauschale netto zzgl. Auslagenersatz pro Einheit</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <img src="assets/grundwert-logo.png" alt="GRUNDWERT">
+      <p>
+        Servicecenter Freiburg-Wiehre, Lorettostraße 32 ·
+        <a href="tel:+497615899815">0761 - 58 99 815</a>
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
