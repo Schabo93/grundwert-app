@@ -434,6 +434,16 @@ select:disabled {
   background: var(--deep);
 }
 
+.fee-result dl div:last-child {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.fee-result dl div:last-child dd {
+  text-align: left;
+}
+
 .fee-result dt {
   color: #e6e1dc;
 }
@@ -538,6 +548,10 @@ select:disabled {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .service-grid > :last-child {
+    grid-column: span 2;
+  }
+
   .fee-result {
     min-height: 0;
   }
@@ -586,6 +600,7 @@ select:disabled {
 
   .value-row {
     width: 100%;
+    max-width: none;
   }
 }
 
@@ -605,7 +620,8 @@ select:disabled {
     grid-template-columns: 1fr;
   }
 
-  .trust-band div:last-child {
+  .trust-band div:last-child,
+  .service-grid > :last-child {
     grid-column: auto;
   }
 
@@ -635,6 +651,10 @@ select:disabled {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 12px;
+  }
+
+  .fee-result dl div:last-child {
+    grid-template-columns: 1fr;
   }
 
   .fee-examples article {
