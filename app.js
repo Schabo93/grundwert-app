@@ -26,6 +26,7 @@ const complexityFactor = {
 };
 
 const elements = {
+  calculator: document.querySelector(".calculator"),
   service: document.querySelector("#service"),
   marketValue: document.querySelector("#market-value"),
   complexity: document.querySelector("#complexity"),
@@ -121,8 +122,8 @@ function renderFee() {
     const feePrefix = fee.service === "restnutzungsdauer" ? "ab " : "";
 
     elements.feeNet.textContent = `${feePrefix}${formatEuro(fee.net)} netto`;
-    elements.feeTax.textContent = formatEuro(fee.tax);
-    elements.feeGross.textContent = formatEuro(fee.gross);
+    elements.feeTax.textContent = `${feePrefix}${formatEuro(fee.tax)}`;
+    elements.feeGross.textContent = `${feePrefix}${formatEuro(fee.gross)}`;
   }
 
   elements.feeNote.textContent = fee.note;
@@ -143,6 +144,8 @@ function syncMarketValue() {
 
   renderFee();
 }
+
+elements.calculator.addEventListener("submit", (e) => e.preventDefault());
 
 elements.service.addEventListener("change", () => {
   renderServiceState(elements.service.value);
