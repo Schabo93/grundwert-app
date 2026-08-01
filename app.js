@@ -129,10 +129,17 @@ function renderFee() {
 }
 
 function syncMarketValue() {
-  const value = Number(elements.marketValue.value) || 0;
+  const valueStr = elements.marketValue.value;
+  if (valueStr === "") {
+    renderFee();
+    return;
+  }
+  const value = Number(valueStr) || 0;
   const clamped = Math.min(Math.max(value, 0), 2200000);
 
-  elements.marketValue.value = clamped;
+  if (clamped !== value) {
+    elements.marketValue.value = clamped;
+  }
 
   renderFee();
 }
